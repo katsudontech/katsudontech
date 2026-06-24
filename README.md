@@ -5,8 +5,8 @@
 日常の課題解決から、AIを用いた新しい体験の設計まで、フルスタックに手を動かして開発しています。
 
 ## 🛠 Tech Stack
-- **Languages**: Python, TypeScript, Go
-- **Frontend / Backend**: Next.js, Node.js, Flask
+- **Languages**: Python, TypeScript
+- **Frontend / Backend**: Next.js, Node.js, Vue.js, Flask
 - **Database / BaaS**: Supabase, Vercel KV
 - **Others**: Gemini API, LINE Messaging API, Git
 
@@ -33,7 +33,7 @@ Wikipediaの記事をLLMで動的に要約・整形し、タイピング教材�
 ## 💡 Other Projects
 - **Coyote Online**: ボードゲーム「コヨーテ」を完全オンラインで遊べるように開発したWebアプリケーション。
   - [🔗 リポジトリを見る](https://github.com/katsudontech/coyote-online)
-- **サークルの出欠席管理アプリ**: サークル運営における出欠管理の煩雑さを解消するために開発したWebアプリ。
+- **あつまろっく！**: サークル運営における出欠管理の煩雑さを解消するために開発した、サークルの出欠席管理Webアプリ。
   - [🔗 リポジトリを見る](https://github.com/katsudontech/atsumalock)
 
 ## 📈 Activities & Interests
