@@ -16,7 +16,7 @@
 Wikipediaの記事をLLMで動的に要約・整形し、タイピング教材として遊べるWebアプリケーション。
 - **Technologies**: Next.js / Gemini API
 - **Highlights**: フロントエンドの描画（文節ごとのハイライト等）を最適化するため、Gemini APIに対して「文節と読みがなをペアにしたJSON配列」を出力するようFew-shotプロンプティングを設計。タイピングの妨げになる記号を除外するなど、UX向上に向けたLLMの構造化出力制御を実装しました。
-- [🔗 リポジトリを見る](https://github.com/katsudontech/nandemo-typing) / [🌐 アプリで遊ぶ](https://nandemo-typing.vercel.app)
+- [🔗 リポジトリを見る](https://github.com/katsudontech/wiki-typing) / [🌐 アプリで遊ぶ](https://wiki-typing.vercel.app)
 
 ### 2. Coyote Online Forehead
 スマホの画面を実際のカードに見立てて、対面でおでこに掲げながら遊ぶことができるWebアプリケーション。
