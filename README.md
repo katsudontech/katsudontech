@@ -34,7 +34,7 @@ Wikipediaの記事をLLMで動的に要約・整形し、タイピング教材�
 - **Coyote Online**: ボードゲーム「コヨーテ」を完全オンラインで遊べるように開発したWebアプリケーション。
   - [🔗 リポジトリを見る](https://github.com/katsudontech/coyote-online)
 - **あつまろっく！**: サークル運営における出欠管理の煩雑さを解消するために開発した、サークルの出欠席管理Webアプリ。
-  - [🔗 リポジトリを見る](https://github.com/katsudontech/atsumalock)
+  - [🔗 リポジトリを見る](https://github.com/katsudontech/atsumalock-public)
 
 ## 📈 Activities & Interests
 - **アルゴリズム・データ構造**: AtCoderにてPythonを用いて競技プログラミングに参加（BFS、DFS、DP、セグメント木などの実装経験）。
